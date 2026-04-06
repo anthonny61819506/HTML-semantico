@@ -1,5 +1,6 @@
 *{
-    margin:20px auto
+    margin: auto;
+    margin-top: 20px;
 }
 
 header{
@@ -7,13 +8,15 @@ header{
     border:3px solid #BD081C;
     width: 1264px;
     height: 224px;
+    margin-bottom: 20;
        
 }
 nav{
     background-color: #E0FFA8;
-    border: 3px #598527;
+    border: 3px solid #598527;
     width: 1166px;
     height: 111px;
+    
 
 }
 main{
@@ -23,12 +26,16 @@ main{
     height: 679px;
     display: flex;
     
+    
 }
 article{
-    background-color: #DDDDDD;
+    background-color: #DDD;
     border: 3px solid #464646;
+    color: #DDDDDD;
     width: 980px;
     height: 561px;
+    margin-left: -30px;
+    
 }
 section{
     background-color: #CCFFFF;
@@ -44,14 +51,50 @@ footer{
     height: 224px;
 
 }
+aside{
+    background-color: #DDDDDD;
+    border: 3px solid #464646;
+    width: 168px;
+    height: 559px;
+    margin-top: 50;
+    margin-left: -20;
+}
 
 header > p{
     background-color: #BD081C;
     color: #fff;
     width: 140px;
-    height: 38px;
-    font-size: 23.8px;
+    height: 30px;
+    font-size: 20px;
     font-family: sans-serif;
     text-align: center;
     
+}
+p{
+    color: #fff;
+    width: 100px;
+    padding: 3px 0px;
+    text-align: center;
+    font-family: sans-serif;
+    margin: 0;
+    font-size: 15px;
+    
+
+}
+nav > p{
+    background-color: #598527;
+    
+}
+header > p, main > p, footer > p {
+    background-color: #BD081C;
+}
+main > p {
+    width: 100px;
+    height: 30px;
+} 
+  article > p {
+    background-color: #464646;
+}
+ aside > p{
+    background-color: #464646;
 }
